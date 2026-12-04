@@ -1,0 +1,45 @@
+/* Estilos del catálogo */
+
+body {
+  font-family: system-ui, sans-serif;
+  margin: 0;
+  padding: 1rem;
+}
+
+#catalogo {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.tarjeta {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 0.5rem;
+  cursor: pointer;
+}
+
+.tarjeta img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+/* Clase para ocultar elementos (filtros, detalle…) */
+.oculto {
+  display: none;
+}
+
+/* Botón de filtro u orden activo */
+.activo {
+  font-weight: bold;
+}
+
+#detalle {
+  position: fixed;
+  inset: 10% 20%;
+  background: white;
+  border: 1px solid #999;
+  padding: 1rem;
+  overflow: auto;
+}
