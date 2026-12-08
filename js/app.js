@@ -13,7 +13,7 @@ function actualizarContador() {
 }
 
 // Inicio
-pintarTarjetas(catalogo); // A
+pintarTarjetas(albumes); // A
 crearFiltros();           // B
 prepararOrden();          // C
 prepararDetalle();        // C
