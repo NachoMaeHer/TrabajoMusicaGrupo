@@ -43,3 +43,7 @@ body {
   padding: 1rem;
   overflow: auto;
 }
+
+/* animación añadida */
+.tarjeta { transition: transform 0.3s ease; }
+.tarjeta:hover { transform: scale(1.05); }
