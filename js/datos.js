@@ -33,7 +33,7 @@ const albumes = [
     artista: "Pink Floyd",
     portada: "img/dark-side-of-the-moon.jpg",
     resumen: "Álbum conceptual sobre el paso del tiempo, la locura y la vida.",
-    genero: "Rock progresivo",
+    genero: "Rock",
     precio: 28,
     detalles: { anio: 1973, canciones: 10, sello: "Harvest" },
   },
@@ -44,7 +44,7 @@ const albumes = [
     portada: "img/kind-of-blue.jpg",
     resumen:
       "Obra maestra del jazz modal y uno de los discos de jazz más vendidos.",
-    genero: "Jazz",
+    genero: "Alternativo",
     precio: 24,
     detalles: { anio: 1959, canciones: 5, sello: "Columbia" },
   },
@@ -54,7 +54,7 @@ const albumes = [
     artista: "Nirvana",
     portada: "img/nevermind.jpg",
     resumen: "El disco que llevó el grunge al gran público.",
-    genero: "Grunge",
+    genero: "Rock",
     precio: 20,
     detalles: { anio: 1991, canciones: 12, sello: "DGC" },
   },
@@ -76,7 +76,7 @@ const albumes = [
     portada: "img/back-in-black.jpg",
     resumen:
       "Homenaje a Bon Scott y uno de los discos de hard rock más icónicos.",
-    genero: "Hard rock",
+    genero: "Rock",
     precio: 21,
     detalles: { anio: 1980, canciones: 10, sello: "Atlantic" },
   },
@@ -131,7 +131,7 @@ const albumes = [
     portada: "img/purple-rain.jpg",
     resumen:
       "Banda sonora de la película homónima y cumbre creativa de Prince.",
-    genero: "Pop rock",
+    genero: "Pop",
     precio: 23,
     detalles: { anio: 1984, canciones: 9, sello: "Warner Bros." },
   },
@@ -142,7 +142,7 @@ const albumes = [
     portada: "img/blue.jpg",
     resumen:
       "Álbum íntimo y confesional, referente del folk y la canción de autor.",
-    genero: "Folk",
+    genero: "Alternativo",
     precio: 19,
     detalles: { anio: 1971, canciones: 10, sello: "Reprise" },
   },
@@ -163,7 +163,7 @@ const albumes = [
     portada: "img/led-zeppelin-iv.jpg",
     resumen:
       "Incluye 'Stairway to Heaven' y consolidó el sonido del rock de los 70.",
-    genero: "Hard rock",
+    genero: "Rock",
     precio: 24,
     detalles: { anio: 1971, canciones: 8, sello: "Atlantic" },
   },
@@ -183,7 +183,7 @@ const albumes = [
     artista: "Duran Duran",
     portada: "img/rio.jpg",
     resumen: "Referente del new wave y del pop sofisticado de los 80.",
-    genero: "New wave",
+    genero: "Alternativo",
     precio: 18,
     detalles: { anio: 1982, canciones: 9, sello: "EMI" },
   },
@@ -204,7 +204,7 @@ const albumes = [
     portada: "img/un-verano-sin-ti.jpg",
     resumen:
       "Álbum de reguetón y ritmos caribeños que dominó las listas mundiales.",
-    genero: "Reguetón",
+    genero: "Pop",
     precio: 21,
     detalles: { anio: 2022, canciones: 23, sello: "Rimas" },
   },
@@ -226,7 +226,7 @@ const albumes = [
     portada: "img/hounds-of-love.jpg",
     resumen:
       "Obra experimental y emotiva que consolidó a Kate Bush como artista singular.",
-    genero: "Art pop",
+    genero: "Pop",
     precio: 23,
     detalles: { anio: 1985, canciones: 12, sello: "EMI" },
   },
@@ -247,7 +247,7 @@ const albumes = [
     portada: "img/velvet-underground.jpg",
     resumen:
       "Debut experimental que influyó en generaciones de músicos de rock alternativo.",
-    genero: "Rock alternativo",
+    genero: "Rock",
     precio: 20,
     detalles: { anio: 1967, canciones: 11, sello: "Verve" },
   },
@@ -258,7 +258,7 @@ const albumes = [
     portada: "img/frank.jpg",
     resumen:
       "Debut de Amy Winehouse en el que mezcla soul y jazz con letras honestas.",
-    genero: "Soul",
+    genero: "Alternativo",
     precio: 19,
     detalles: { anio: 2003, canciones: 12, sello: "Island" },
   },
@@ -269,12 +269,12 @@ const albumes = [
     portada: "img/appetite-for-destruction.jpg",
     resumen:
       "Debut crudo y salvaje que revitalizó el hard rock a finales de los 80.",
-    genero: "Hard rock",
+    genero: "Rock",
     precio: 21,
     detalles: { anio: 1987, canciones: 12, sello: "Geffen" },
   },
 ];
 
 /* Las portadas se han sacado de las imagenes de los álbumes de 'wikipedia.org'. 
-Con la excepción de 'hotel-california.jpg' que se ha obtenido de 'https://www.altaonline.com', 
-el 7/dic/2026. En algunos casos se redimensionó la imagen con IA */
+Con la excepción de 'hotel-california.jpg' que se ha obtenido de 
+'https://www.altaonline.com'. En algunos casos se redimensionó la imagen con IA */
